@@ -1,0 +1,2 @@
+# taproom-privacy
+privacy policy
